@@ -1,0 +1,12 @@
+{
+  "name": "rainbreak",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "three": "0.174.0",
+    "esbuild": "0.25.0"
+  }
+}
