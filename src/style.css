@@ -83,3 +83,11 @@ select{background:#152c40;border:1px solid #95bfd255;padding:.34em .64em;width:1
 @media(max-height:610px){.menuMain{top:15.5%;min-width:281px}.logo{font-size:16vh}.options{margin:2.3vh 0 1.5vh}.play{font-size:1.12em}.modes button{height:2.54em}.cards{margin:1em auto}.card{min-height:15em;padding:1.1em}.card svg{height:3.5em}.panel{padding:1.45em}.dock{bottom:2.2%}.hintline{font-size:.82em}.rule{margin:1em 0}}
 @media(max-aspect-ratio:1/1){.dock{flex-wrap:wrap}.cover{background-position:60% center}.cover:before{background:#02091275}.menuMain{left:6%;min-width:88vw}.topline>span{display:none}.topline{justify-content:flex-end}.row{gap:.6em}.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.card{min-height:0}.card svg{display:none}.statgrid{grid-template-columns:repeat(2,1fr)}}
 
+html:lang(en) .logo{font-family:Impact, sans-serif;font-weight:400;font-size:min(7.2vw,12vh);letter-spacing:-.02em;-webkit-text-stroke:0}
+html:lang(en) .sub{display:none}
+html:lang(en) .logo:after{color:#fff}
+html:lang(en) .options{gap:.8em}
+html:lang(en) .hintline{min-height:3em}
+html:lang(en) .card{letter-spacing:0}
+html:lang(en) .cfg{grid-template-columns:1.3fr 1fr 2.5em}
+html:lang(en) .topline div{gap:.5em}

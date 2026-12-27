@@ -12,13 +12,13 @@ One **4.1 MiB HTML file** holds a neon city, three guns, a plasma katana, nine f
 
 ## Skip straight to the dragon
 
-Select **猎龙行动** (Dragon Hunt), the gold button below the red one. You start with four upgrades and a charged ultimate. Aim for the head. When the shield goes up, break the three golden locks or send the dragon’s own shots back at them.
+Select **Dragon Hunt**, the gold button below the red one. You start with four upgrades and a charged ultimate. Aim for the head. When the shield goes up, break the three golden locks or send the dragon’s own shots back at them.
 
 ![A mechanical dragon flies over the rooftops during an eclipse](dragon.jpg)
 
 ## Your first run
 
-Use a desktop browser with WebGL 2, a keyboard and a mouse. The game interface is in Chinese. Pick **突入东港** (red button) for the campaign, **首领连战** for Boss Rush or **无尽作战** for Endless. Difficulty goes from casual to standard to extreme, left to right.
+Use a desktop browser with WebGL 2, a keyboard and a mouse. English is the default. Select **中文** on the title screen to switch languages. Pick **Campaign** (red button) for the campaign, **Boss Rush** or **Endless** for the other modes. Difficulty goes from casual to standard to extreme, left to right.
 
 | Input | Action |
 | --- | --- |
@@ -58,3 +58,4 @@ Start with [combat.js](src/combat.js) for parries, [director.js](src/director.js
 The project code is available under the [MIT License](LICENSE). Three.js retains its [own MIT notice](src/LICENSE-THREE.txt). The cover images and music, including their embedded copies, are excluded from the code license. No separate license to reuse those assets is granted here.
 
 If you play, [tell me which fight made you want one more run](https://github.com/yyhiko10-boop/rainbreak/issues).
+
